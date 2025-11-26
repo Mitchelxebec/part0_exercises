@@ -80,6 +80,7 @@ sequenceDiagram
     browser->>server: POST /exampleapp/new_note_spa
     server-->>browser: 201 Created (JSON response)
     Note right of browser: SPA continues running; no page reload
+    browser->>browser: UI stays updated
 ```
 
 ---
