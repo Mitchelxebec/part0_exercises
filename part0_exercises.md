@@ -2,10 +2,9 @@
 
 This file contains the required sequence diagrams for Part 0 exercises:
 
-- Creating a new note 
+- Creating a new note
 - Single page app diagram
 - New note in Single page app diagram
-
 
 ---
 
@@ -76,14 +75,10 @@ sequenceDiagram
 sequenceDiagram
     participant browser
     participant server
-
     Note right of browser: User types a note and clicks Save
-
     Note right of browser: Browser adds the new note to local state and updates UI instantly
-
     browser->>server: POST /exampleapp/new_note_spa
     server-->>browser: 201 Created (JSON response)
-
     Note right of browser: SPA continues running; no page reload
 ```
 
